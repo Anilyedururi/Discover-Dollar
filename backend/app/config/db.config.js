@@ -1,3 +1,7 @@
 module.exports = {
-  url: "process.env.MONGO_URL"
+  HOST: "mongo",
+  PORT: 27017,
+  DB: "discover_dollar",
+  USER: "admin",
+  PASSWORD: "password123"
 };
