@@ -25,3 +25,39 @@ Run `ng serve --port 8081`
 You can modify the `src/app/services/tutorial.service.ts` file to adjust how the frontend interacts with the backend.
 
 Navigate to `http://localhost:8081/`
+
+
+-------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+project-root/
+│
+├── frontend/
+│   ├── Dockerfile
+│   └── source code
+│
+├── backend/
+│   ├── Dockerfile
+│   └── source code
+|   └── server.js
+│
+├── nginx/
+│   └── default.conf
+│
+├── docker-compose.yml
+│
+├── jenkins.jenkinsfile
+│   
+│
+└── README.md
+
+-------------------------------------------------------------------------
+
+Dockerfile for Frontend 
+Dockerfile for Backend
+nginx for reverse proxy
+server.js for start backend and connect for database
+docker compose.yaml for to define all services together in a single configuration file.
+jenkins file is used for  avoiding manually building and deploying and jenkins performs everything automatically.
+
+
